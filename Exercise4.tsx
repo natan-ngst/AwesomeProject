@@ -5,6 +5,7 @@ import {
   TextInput,
   TouchableOpacity,
   StyleSheet,
+  Image,
 } from 'react-native';
 
 const SignInScreen = () => {
@@ -19,6 +20,12 @@ const SignInScreen = () => {
 
   return (
     <View style={styles.container}>
+      <Image
+        source={{
+          uri: 'https://reactnative.dev/img/tiny_logo.png',
+        }}
+        style={styles.image}
+      />
       <Text style={styles.title}>Welcome</Text>
 
       <Text style={styles.label}>Username</Text>
@@ -80,6 +87,13 @@ const styles = StyleSheet.create({
     color: '#fff',
     fontSize: 16,
     fontWeight: 'bold',
+  },
+
+  image: {
+    width: 200,
+    height: 200,
+    margin: 100,
+    borderRadius: 400,
   },
 });
 
